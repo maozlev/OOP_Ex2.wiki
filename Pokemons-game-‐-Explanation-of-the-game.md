@@ -9,6 +9,7 @@ You need to input your ID and the scenario you want to run.
 
 2. Stage two:
 After you put ID and scenario, the game begins:
+
 ![image](https://i.ibb.co/CmnNfMb/Pokemon-game.png)
 
 **There are two pokemons, Pikachu and Mewtwo:**
