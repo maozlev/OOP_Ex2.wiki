@@ -2,12 +2,25 @@
 
 The game is managed by a server of the OOP course.
 
-1. Stage one:
+There are two ways to run the game:
+- Download the Ex2.jar and double-click it.
+- Download the Ex2.jar and run it via the command line with the command below:
+
+`java -jar Ex2.jar`
+
+_You can also run a specific scenario through the command line like this:_
+
+`java -jar Ex2.jar [id] [scenario-number]`
+
+_If you double click the jar - The login panel will open._
+
+
+### 1. Stage one:
 You need to input your ID and the scenario you want to run.
 
 ![image](https://i.ibb.co/T20bGq2/Panel-game.png)
 
-2. Stage two:
+### 2. Stage two:
 After you put ID and scenario, the game begins:
 
 ![image](https://i.ibb.co/CmnNfMb/Pokemon-game.png)
