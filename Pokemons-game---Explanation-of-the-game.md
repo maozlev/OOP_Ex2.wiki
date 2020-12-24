@@ -1,4 +1,13 @@
-# Our score:
+# Let's talk about the game
+
+The game is managed by a server of the OOP course.
+
+1. Stage one:
+You need to input your ID and the scenario you want to run.
+
+![](https://ibb.co/KjL4b3Y)
+
+# Our grades:
 
 | Level | Grade | Moves |
 |-------|-------|-------|
