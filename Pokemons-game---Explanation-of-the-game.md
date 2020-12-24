@@ -5,7 +5,18 @@ The game is managed by a server of the OOP course.
 1. Stage one:
 You need to input your ID and the scenario you want to run.
 
-![](https://ibb.co/KjL4b3Y)
+![image](https://i.ibb.co/T20bGq2/Panel-game.png)
+
+2. Stage two:
+After you put ID and scenario, the game begins:
+![image](https://i.ibb.co/CmnNfMb/Pokemon-game.png)
+
+**There are two pokemons, Pikachu and Mewtwo:**
+
+_Pikachu represents pokemons with type '1' which means those pokemons are on edge from the lower vertex to the higher vertex_
+
+_Mewtwo represents pokemons with type '-1' which means those pokemons are on edge from the higher vertex to the lower vertex_
+
 
 # Our grades:
 
